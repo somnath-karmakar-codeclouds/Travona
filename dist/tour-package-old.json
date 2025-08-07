@@ -1,0 +1,1178 @@
+[
+  {
+    "id": 1,
+    "destination": "Cape Town, South Africa",
+    "category": "Wildlife",
+    "packageName": "Safari Adventure",
+    "price": "$1894",
+    "duration": "4 Nights / 5 Days",
+    "rating": 5.0,
+    "images": [
+      "https://picsum.photos/seed/cape_town_south_africa_1_1/800/600",
+      "https://picsum.photos/seed/cape_town_south_africa_1_2/800/600"
+    ],
+    "description": "Travel across vast savannahs and lush jungles.",
+    "shortDescription": "Discover ancient cultures and wild landscapes.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Adventure", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 2, "title": "Day 2: Safari", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 3, "title": "Day 3: Arrival", "activity": "Meet local communities and experience traditions." },
+      { "day": 4, "title": "Day 4: Cultural Tour", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 5, "title": "Day 5: Arrival", "activity": "Farewell breakfast and transfer." }
+    ]
+  },
+  {
+    "id": 2,
+    "destination": "Maasai Mara, Kenya",
+    "category": "Wildlife",
+    "packageName": "Savannah Journey",
+    "price": "$2901",
+    "duration": "4 Nights / 5 Days",
+    "rating": 4.7,
+    "images": [
+      "https://picsum.photos/seed/maasai_mara_kenya_2_1/800/600",
+      "https://picsum.photos/seed/maasai_mara_kenya_2_2/800/600"
+    ],
+    "description": "Travel across vast savannahs and lush jungles.",
+    "shortDescription": "Discover ancient cultures and wild landscapes.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Adventure", "activity": "Meet local communities and experience traditions." },
+      { "day": 2, "title": "Day 2: Departure", "activity": "Farewell breakfast and transfer." },
+      { "day": 3, "title": "Day 3: Arrival", "activity": "Participants explore local culture and nature." },
+      { "day": 4, "title": "Day 4: Cultural Tour", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 5, "title": "Day 5: Nature Walk", "activity": "Visitors enjoy wildlife safaris and hikes." }
+    ]
+  },
+  {
+    "id": 3,
+    "destination": "Kruger National Park, South Africa",
+    "category": "Wildlife",
+    "packageName": "Nature Expedition",
+    "price": "$2692",
+    "duration": "3 Nights / 4 Days",
+    "rating": 4.8,
+    "images": [
+      "https://picsum.photos/seed/kruger_national_park_south_africa_3_1/800/600",
+      "https://picsum.photos/seed/kruger_national_park_south_africa_3_2/800/600"
+    ],
+    "description": "Go on thrilling safaris and explore breathtaking landscapes.",
+    "shortDescription": "Explore the heart of African wilderness.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Arrival", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 2, "title": "Day 2: Leisure", "activity": "Travelers can learn about natural beauty." },
+      { "day": 3, "title": "Day 3: Adventure", "activity": "Participants explore local culture and nature." },
+      { "day": 4, "title": "Day 4: Cultural Tour", "activity": "Relax at scenic spots and observe native fauna." }
+    ]
+  },
+  {
+    "id": 4,
+    "destination": "Okavango Delta, Botswana",
+    "category": "Wildlife",
+    "packageName": "Big Five Safari",
+    "price": "$1794",
+    "duration": "4 Nights / 5 Days",
+    "rating": 4.9,
+    "images": [
+      "https://picsum.photos/seed/okavango_delta_botswana_4_1/800/600",
+      "https://picsum.photos/seed/okavango_delta_botswana_4_2/800/600"
+    ],
+    "description": "Witness the majestic wildlife in its natural habitat.",
+    "shortDescription": "Enjoy up-close encounters with exotic wildlife.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Cultural Tour", "activity": "Farewell breakfast and transfer." },
+      { "day": 2, "title": "Day 2: Nature Walk", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 3, "title": "Day 3: Arrival", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 4, "title": "Day 4: Nature Walk", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 5, "title": "Day 5: Adventure", "activity": "Participants explore local culture and nature." }
+    ]
+  },
+  {
+    "id": 5,
+    "destination": "Okavango Delta, Botswana",
+    "category": "Wildlife",
+    "packageName": "Safari Adventure",
+    "price": "$2392",
+    "duration": "3 Nights / 4 Days",
+    "rating": 4.9,
+    "images": [
+      "https://picsum.photos/seed/okavango_delta_botswana_5_1/800/600",
+      "https://picsum.photos/seed/okavango_delta_botswana_5_2/800/600"
+    ],
+    "description": "Enjoy close encounters with Africa's Big Five.",
+    "shortDescription": "Enjoy up-close encounters with exotic wildlife.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Safari", "activity": "Travelers can learn about natural beauty." },
+      { "day": 2, "title": "Day 2: Departure", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 3, "title": "Day 3: Adventure", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 4, "title": "Day 4: Departure", "activity": "Farewell breakfast and transfer." }
+    ]
+  },
+  {
+    "id": 6,
+    "destination": "Okavango Delta, Botswana",
+    "category": "Wildlife",
+    "packageName": "Nature Expedition",
+    "price": "$1734",
+    "duration": "5 Nights / 6 Days",
+    "rating": 4.9,
+    "images": [
+      "https://picsum.photos/seed/okavango_delta_botswana_6_1/800/600",
+      "https://picsum.photos/seed/okavango_delta_botswana_6_2/800/600"
+    ],
+    "description": "Enjoy close encounters with Africa's Big Five.",
+    "shortDescription": "Visit scenic and wildlife-rich destinations.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Arrival", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 2, "title": "Day 2: Cultural Tour", "activity": "Farewell breakfast and transfer." },
+      { "day": 3, "title": "Day 3: Safari", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 4, "title": "Day 4: Nature Walk", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 5, "title": "Day 5: Nature Walk", "activity": "Participants explore local culture and nature." },
+      { "day": 6, "title": "Day 6: Safari", "activity": "Farewell breakfast and transfer." }
+    ]
+  },
+  {
+    "id": 7,
+    "destination": "Okavango Delta, Botswana",
+    "category": "Wildlife",
+    "packageName": "Wildlife Tour",
+    "price": "$2965",
+    "duration": "4 Nights / 5 Days",
+    "rating": 4.5,
+    "images": [
+      "https://picsum.photos/seed/okavango_delta_botswana_7_1/800/600",
+      "https://picsum.photos/seed/okavango_delta_botswana_7_2/800/600"
+    ],
+    "description": "Travel across vast savannahs and lush jungles.",
+    "shortDescription": "Enjoy up-close encounters with exotic wildlife.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Leisure", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 2, "title": "Day 2: Nature Walk", "activity": "Participants explore local culture and nature." },
+      { "day": 3, "title": "Day 3: Cultural Tour", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 4, "title": "Day 4: Departure", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 5, "title": "Day 5: Adventure", "activity": "Relax at scenic spots and observe native fauna." }
+    ]
+  },
+  {
+    "id": 8,
+    "destination": "Cape Town, South Africa",
+    "category": "Wildlife",
+    "packageName": "Wildlife Tour",
+    "price": "$2690",
+    "duration": "5 Nights / 6 Days",
+    "rating": 4.5,
+    "images": [
+      "https://picsum.photos/seed/cape_town_south_africa_8_1/800/600",
+      "https://picsum.photos/seed/cape_town_south_africa_8_2/800/600"
+    ],
+    "description": "Travel across vast savannahs and lush jungles.",
+    "shortDescription": "You will experience historic landmarks.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Departure", "activity": "Participants explore local culture and nature." },
+      { "day": 2, "title": "Day 2: Nature Walk", "activity": "Participants explore local culture and nature." },
+      { "day": 3, "title": "Day 3: Nature Walk", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 4, "title": "Day 4: Nature Walk", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 5, "title": "Day 5: Leisure", "activity": "Travelers can learn about natural beauty." },
+      { "day": 6, "title": "Day 6: Departure", "activity": "Participants explore local culture and nature." }
+    ]
+  },
+  {
+    "id": 9,
+    "destination": "Kruger National Park, South Africa",
+    "category": "Wildlife",
+    "packageName": "Safari Adventure",
+    "price": "$1940",
+    "duration": "4 Nights / 5 Days",
+    "rating": 4.7,
+    "images": [
+      "https://picsum.photos/seed/kruger_national_park_south_africa_9_1/800/600",
+      "https://picsum.photos/seed/kruger_national_park_south_africa_9_2/800/600"
+    ],
+    "description": "Witness the majestic wildlife in its natural habitat.",
+    "shortDescription": "Discover ancient cultures and wild landscapes.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Nature Walk", "activity": "Participants explore local culture and nature." },
+      { "day": 2, "title": "Day 2: Nature Walk", "activity": "Farewell breakfast and transfer." },
+      { "day": 3, "title": "Day 3: Departure", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 4, "title": "Day 4: Leisure", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 5, "title": "Day 5: Departure", "activity": "Enjoy riverside picnics and birdwatching." }
+    ]
+  },
+  {
+    "id": 10,
+    "destination": "Bwindi Forest, Uganda",
+    "category": "Wildlife",
+    "packageName": "Safari Adventure",
+    "price": "$1781",
+    "duration": "6 Nights / 7 Days",
+    "rating": 4.7,
+    "images": [
+      "https://picsum.photos/seed/bwindi_forest_uganda_10_1/800/600",
+      "https://picsum.photos/seed/bwindi_forest_uganda_10_2/800/600"
+    ],
+    "description": "Travel across vast savannahs and lush jungles.",
+    "shortDescription": "You will experience historic landmarks.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Arrival", "activity": "Farewell breakfast and transfer." },
+      { "day": 2, "title": "Day 2: Cultural Tour", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 3, "title": "Day 3: Nature Walk", "activity": "Travelers can learn about natural beauty." },
+      { "day": 4, "title": "Day 4: Leisure", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 5, "title": "Day 5: Departure", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 6, "title": "Day 6: Cultural Tour", "activity": "Meet local communities and experience traditions." },
+      { "day": 7, "title": "Day 7: Cultural Tour", "activity": "Visitors enjoy wildlife safaris and hikes." }
+    ]
+  },
+  {
+    "id": 11,
+    "destination": "Okavango Delta, Botswana",
+    "category": "Wildlife",
+    "packageName": "Savannah Journey",
+    "price": "$2621",
+    "duration": "5 Nights / 6 Days",
+    "rating": 4.8,
+    "images": [
+      "https://picsum.photos/seed/okavango_delta_botswana_11_1/800/600",
+      "https://picsum.photos/seed/okavango_delta_botswana_11_2/800/600"
+    ],
+    "description": "Travel across vast savannahs and lush jungles.",
+    "shortDescription": "Visit scenic and wildlife-rich destinations.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Adventure", "activity": "Meet local communities and experience traditions." },
+      { "day": 2, "title": "Day 2: Safari", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 3, "title": "Day 3: Departure", "activity": "Farewell breakfast and transfer." },
+      { "day": 4, "title": "Day 4: Cultural Tour", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 5, "title": "Day 5: Arrival", "activity": "Participants explore local culture and nature." },
+      { "day": 6, "title": "Day 6: Arrival", "activity": "Farewell breakfast and transfer." }
+    ]
+  },
+  {
+    "id": 12,
+    "destination": "Serengeti, Tanzania",
+    "category": "Wildlife",
+    "packageName": "Wildlife Tour",
+    "price": "$1866",
+    "duration": "5 Nights / 6 Days",
+    "rating": 4.9,
+    "images": [
+      "https://picsum.photos/seed/serengeti_tanzania_12_1/800/600",
+      "https://picsum.photos/seed/serengeti_tanzania_12_2/800/600"
+    ],
+    "description": "Experience nature and exotic animals up close.",
+    "shortDescription": "You will experience historic landmarks.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Cultural Tour", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 2, "title": "Day 2: Cultural Tour", "activity": "Farewell breakfast and transfer." },
+      { "day": 3, "title": "Day 3: Departure", "activity": "Participants explore local culture and nature." },
+      { "day": 4, "title": "Day 4: Nature Walk", "activity": "Travelers can learn about natural beauty." },
+      { "day": 5, "title": "Day 5: Nature Walk", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 6, "title": "Day 6: Departure", "activity": "Visitors enjoy wildlife safaris and hikes." }
+    ]
+  },
+  {
+    "id": 13,
+    "destination": "Etosha National Park, Namibia",
+    "category": "Wildlife",
+    "packageName": "Nature Expedition",
+    "price": "$1989",
+    "duration": "6 Nights / 7 Days",
+    "rating": 4.8,
+    "images": [
+      "https://picsum.photos/seed/etosha_national_park_namibia_13_1/800/600",
+      "https://picsum.photos/seed/etosha_national_park_namibia_13_2/800/600"
+    ],
+    "description": "Experience nature and exotic animals up close.",
+    "shortDescription": "Visit scenic and wildlife-rich destinations.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Cultural Tour", "activity": "Farewell breakfast and transfer." },
+      { "day": 2, "title": "Day 2: Leisure", "activity": "Farewell breakfast and transfer." },
+      { "day": 3, "title": "Day 3: Cultural Tour", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 4, "title": "Day 4: Leisure", "activity": "Farewell breakfast and transfer." },
+      { "day": 5, "title": "Day 5: Adventure", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 6, "title": "Day 6: Leisure", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 7, "title": "Day 7: Departure", "activity": "Visitors enjoy wildlife safaris and hikes." }
+    ]
+  },
+  {
+    "id": 14,
+    "destination": "Chobe National Park, Botswana",
+    "category": "Wildlife",
+    "packageName": "Savannah Journey",
+    "price": "$2792",
+    "duration": "3 Nights / 4 Days",
+    "rating": 4.5,
+    "images": [
+      "https://picsum.photos/seed/chobe_national_park_botswana_14_1/800/600",
+      "https://picsum.photos/seed/chobe_national_park_botswana_14_2/800/600"
+    ],
+    "description": "Experience nature and exotic animals up close.",
+    "shortDescription": "You will experience historic landmarks.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Leisure", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 2, "title": "Day 2: Nature Walk", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 3, "title": "Day 3: Arrival", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 4, "title": "Day 4: Safari", "activity": "Visitors enjoy wildlife safaris and hikes." }
+    ]
+  },
+  {
+    "id": 15,
+    "destination": "Serengeti, Tanzania",
+    "category": "Wildlife",
+    "packageName": "Nature Expedition",
+    "price": "$2570",
+    "duration": "4 Nights / 5 Days",
+    "rating": 4.6,
+    "images": [
+      "https://picsum.photos/seed/serengeti_tanzania_15_1/800/600",
+      "https://picsum.photos/seed/serengeti_tanzania_15_2/800/600"
+    ],
+    "description": "Go on thrilling safaris and explore breathtaking landscapes.",
+    "shortDescription": "Discover ancient cultures and wild landscapes.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Departure", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 2, "title": "Day 2: Nature Walk", "activity": "Farewell breakfast and transfer." },
+      { "day": 3, "title": "Day 3: Cultural Tour", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 4, "title": "Day 4: Arrival", "activity": "Participants explore local culture and nature." },
+      { "day": 5, "title": "Day 5: Leisure", "activity": "Meet local communities and experience traditions." }
+    ]
+  },
+  {
+    "id": 16,
+    "destination": "Bwindi Forest, Uganda",
+    "category": "Wildlife",
+    "packageName": "Big Five Safari",
+    "price": "$2157",
+    "duration": "6 Nights / 7 Days",
+    "rating": 4.6,
+    "images": [
+      "https://picsum.photos/seed/bwindi_forest_uganda_16_1/800/600",
+      "https://picsum.photos/seed/bwindi_forest_uganda_16_2/800/600"
+    ],
+    "description": "Witness the majestic wildlife in its natural habitat.",
+    "shortDescription": "Visit scenic and wildlife-rich destinations.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Departure", "activity": "Participants explore local culture and nature." },
+      { "day": 2, "title": "Day 2: Leisure", "activity": "Participants explore local culture and nature." },
+      { "day": 3, "title": "Day 3: Nature Walk", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 4, "title": "Day 4: Safari", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 5, "title": "Day 5: Safari", "activity": "Participants explore local culture and nature." },
+      { "day": 6, "title": "Day 6: Adventure", "activity": "Travelers can learn about natural beauty." },
+      { "day": 7, "title": "Day 7: Leisure", "activity": "Farewell breakfast and transfer." }
+    ]
+  },
+  {
+    "id": 17,
+    "destination": "Okavango Delta, Botswana",
+    "category": "Wildlife",
+    "packageName": "Savannah Journey",
+    "price": "$1890",
+    "duration": "4 Nights / 5 Days",
+    "rating": 4.9,
+    "images": [
+      "https://picsum.photos/seed/okavango_delta_botswana_17_1/800/600",
+      "https://picsum.photos/seed/okavango_delta_botswana_17_2/800/600"
+    ],
+    "description": "Travel across vast savannahs and lush jungles.",
+    "shortDescription": "Discover ancient cultures and wild landscapes.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Leisure", "activity": "Travelers can learn about natural beauty." },
+      { "day": 2, "title": "Day 2: Departure", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 3, "title": "Day 3: Departure", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 4, "title": "Day 4: Leisure", "activity": "Participants explore local culture and nature." },
+      { "day": 5, "title": "Day 5: Leisure", "activity": "Enjoy riverside picnics and birdwatching." }
+    ]
+  },
+  {
+    "id": 18,
+    "destination": "Kruger National Park, South Africa",
+    "category": "Wildlife",
+    "packageName": "Nature Expedition",
+    "price": "$2708",
+    "duration": "3 Nights / 4 Days",
+    "rating": 4.6,
+    "images": [
+      "https://picsum.photos/seed/kruger_national_park_south_africa_18_1/800/600",
+      "https://picsum.photos/seed/kruger_national_park_south_africa_18_2/800/600"
+    ],
+    "description": "Go on thrilling safaris and explore breathtaking landscapes.",
+    "shortDescription": "Explore the heart of African wilderness.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Leisure", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 2, "title": "Day 2: Nature Walk", "activity": "Meet local communities and experience traditions." },
+      { "day": 3, "title": "Day 3: Safari", "activity": "Meet local communities and experience traditions." },
+      { "day": 4, "title": "Day 4: Safari", "activity": "Meet local communities and experience traditions." }
+    ]
+  },
+  {
+    "id": 19,
+    "destination": "Maasai Mara, Kenya",
+    "category": "Wildlife",
+    "packageName": "Nature Expedition",
+    "price": "$2182",
+    "duration": "4 Nights / 5 Days",
+    "rating": 4.7,
+    "images": [
+      "https://picsum.photos/seed/maasai_mara_kenya_19_1/800/600",
+      "https://picsum.photos/seed/maasai_mara_kenya_19_2/800/600"
+    ],
+    "description": "Witness the majestic wildlife in its natural habitat.",
+    "shortDescription": "Visit scenic and wildlife-rich destinations.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Adventure", "activity": "Travelers can learn about natural beauty." },
+      { "day": 2, "title": "Day 2: Arrival", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 3, "title": "Day 3: Adventure", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 4, "title": "Day 4: Nature Walk", "activity": "Farewell breakfast and transfer." },
+      { "day": 5, "title": "Day 5: Leisure", "activity": "Relax at scenic spots and observe native fauna." }
+    ]
+  },
+  {
+    "id": 20,
+    "destination": "Chobe National Park, Botswana",
+    "category": "Wildlife",
+    "packageName": "Big Five Safari",
+    "price": "$2379",
+    "duration": "3 Nights / 4 Days",
+    "rating": 4.6,
+    "images": [
+      "https://picsum.photos/seed/chobe_national_park_botswana_20_1/800/600",
+      "https://picsum.photos/seed/chobe_national_park_botswana_20_2/800/600"
+    ],
+    "description": "Experience nature and exotic animals up close.",
+    "shortDescription": "Visit scenic and wildlife-rich destinations.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Departure", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 2, "title": "Day 2: Cultural Tour", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 3, "title": "Day 3: Safari", "activity": "Meet local communities and experience traditions." },
+      { "day": 4, "title": "Day 4: Safari", "activity": "Farewell breakfast and transfer." }
+    ]
+  },
+  {
+    "id": 21,
+    "destination": "Maasai Mara, Kenya",
+    "category": "Wildlife",
+    "packageName": "Wildlife Tour",
+    "price": "$1696",
+    "duration": "4 Nights / 5 Days",
+    "rating": 4.7,
+    "images": [
+      "https://picsum.photos/seed/maasai_mara_kenya_21_1/800/600",
+      "https://picsum.photos/seed/maasai_mara_kenya_21_2/800/600"
+    ],
+    "description": "Experience nature and exotic animals up close.",
+    "shortDescription": "Visit scenic and wildlife-rich destinations.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Departure", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 2, "title": "Day 2: Arrival", "activity": "Meet local communities and experience traditions." },
+      { "day": 3, "title": "Day 3: Safari", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 4, "title": "Day 4: Cultural Tour", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 5, "title": "Day 5: Leisure", "activity": "Visitors enjoy wildlife safaris and hikes." }
+    ]
+  },
+  {
+    "id": 22,
+    "destination": "Kruger National Park, South Africa",
+    "category": "Wildlife",
+    "packageName": "Nature Expedition",
+    "price": "$1871",
+    "duration": "4 Nights / 5 Days",
+    "rating": 4.9,
+    "images": [
+      "https://picsum.photos/seed/kruger_national_park_south_africa_22_1/800/600",
+      "https://picsum.photos/seed/kruger_national_park_south_africa_22_2/800/600"
+    ],
+    "description": "Experience nature and exotic animals up close.",
+    "shortDescription": "Explore the heart of African wilderness.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Cultural Tour", "activity": "Farewell breakfast and transfer." },
+      { "day": 2, "title": "Day 2: Nature Walk", "activity": "Travelers can learn about natural beauty." },
+      { "day": 3, "title": "Day 3: Nature Walk", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 4, "title": "Day 4: Cultural Tour", "activity": "Participants explore local culture and nature." },
+      { "day": 5, "title": "Day 5: Leisure", "activity": "Relax at scenic spots and observe native fauna." }
+    ]
+  },
+  {
+    "id": 23,
+    "destination": "Chobe National Park, Botswana",
+    "category": "Wildlife",
+    "packageName": "Big Five Safari",
+    "price": "$1735",
+    "duration": "4 Nights / 5 Days",
+    "rating": 4.7,
+    "images": [
+      "https://picsum.photos/seed/chobe_national_park_botswana_23_1/800/600",
+      "https://picsum.photos/seed/chobe_national_park_botswana_23_2/800/600"
+    ],
+    "description": "Enjoy close encounters with Africa's Big Five.",
+    "shortDescription": "Enjoy up-close encounters with exotic wildlife.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Adventure", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 2, "title": "Day 2: Leisure", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 3, "title": "Day 3: Adventure", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 4, "title": "Day 4: Cultural Tour", "activity": "Farewell breakfast and transfer." },
+      { "day": 5, "title": "Day 5: Departure", "activity": "Visitors enjoy wildlife safaris and hikes." }
+    ]
+  },
+  {
+    "id": 24,
+    "destination": "Cape Town, South Africa",
+    "category": "Wildlife",
+    "packageName": "Savannah Journey",
+    "price": "$2513",
+    "duration": "4 Nights / 5 Days",
+    "rating": 4.8,
+    "images": [
+      "https://picsum.photos/seed/cape_town_south_africa_24_1/800/600",
+      "https://picsum.photos/seed/cape_town_south_africa_24_2/800/600"
+    ],
+    "description": "Witness the majestic wildlife in its natural habitat.",
+    "shortDescription": "You will experience historic landmarks.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Safari", "activity": "Farewell breakfast and transfer." },
+      { "day": 2, "title": "Day 2: Arrival", "activity": "Meet local communities and experience traditions." },
+      { "day": 3, "title": "Day 3: Leisure", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 4, "title": "Day 4: Adventure", "activity": "Travelers can learn about natural beauty." },
+      { "day": 5, "title": "Day 5: Leisure", "activity": "Relax at scenic spots and observe native fauna." }
+    ]
+  },
+  {
+    "id": 25,
+    "destination": "Madikwe Game Reserve, South Africa",
+    "category": "Wildlife",
+    "packageName": "Savannah Journey",
+    "price": "$1768",
+    "duration": "4 Nights / 5 Days",
+    "rating": 4.9,
+    "images": [
+      "https://picsum.photos/seed/madikwe_game_reserve_south_africa_25_1/800/600",
+      "https://picsum.photos/seed/madikwe_game_reserve_south_africa_25_2/800/600"
+    ],
+    "description": "Experience nature and exotic animals up close.",
+    "shortDescription": "You will experience historic landmarks.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Adventure", "activity": "Farewell breakfast and transfer." },
+      { "day": 2, "title": "Day 2: Safari", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 3, "title": "Day 3: Cultural Tour", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 4, "title": "Day 4: Safari", "activity": "Farewell breakfast and transfer." },
+      { "day": 5, "title": "Day 5: Arrival", "activity": "Travelers can learn about natural beauty." }
+    ]
+  },
+  {
+    "id": 26,
+    "destination": "Kruger National Park, South Africa",
+    "category": "Wildlife",
+    "packageName": "Nature Expedition",
+    "price": "$2844",
+    "duration": "5 Nights / 6 Days",
+    "rating": 4.5,
+    "images": [
+      "https://picsum.photos/seed/kruger_national_park_south_africa_26_1/800/600",
+      "https://picsum.photos/seed/kruger_national_park_south_africa_26_2/800/600"
+    ],
+    "description": "Go on thrilling safaris and explore breathtaking landscapes.",
+    "shortDescription": "Discover ancient cultures and wild landscapes.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Cultural Tour", "activity": "Participants explore local culture and nature." },
+      { "day": 2, "title": "Day 2: Cultural Tour", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 3, "title": "Day 3: Cultural Tour", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 4, "title": "Day 4: Nature Walk", "activity": "Travelers can learn about natural beauty." },
+      { "day": 5, "title": "Day 5: Departure", "activity": "Participants explore local culture and nature." },
+      { "day": 6, "title": "Day 6: Nature Walk", "activity": "Participants explore local culture and nature." }
+    ]
+  },
+  {
+    "id": 27,
+    "destination": "Zambezi River, Zambia",
+    "category": "Wildlife",
+    "packageName": "Nature Expedition",
+    "price": "$2117",
+    "duration": "4 Nights / 5 Days",
+    "rating": 4.6,
+    "images": [
+      "https://picsum.photos/seed/zambezi_river_zambia_27_1/800/600",
+      "https://picsum.photos/seed/zambezi_river_zambia_27_2/800/600"
+    ],
+    "description": "Enjoy close encounters with Africa's Big Five.",
+    "shortDescription": "You will experience historic landmarks.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Cultural Tour", "activity": "Farewell breakfast and transfer." },
+      { "day": 2, "title": "Day 2: Leisure", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 3, "title": "Day 3: Adventure", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 4, "title": "Day 4: Adventure", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 5, "title": "Day 5: Leisure", "activity": "Travelers can learn about natural beauty." }
+    ]
+  },
+  {
+    "id": 28,
+    "destination": "Etosha National Park, Namibia",
+    "category": "Wildlife",
+    "packageName": "Wildlife Tour",
+    "price": "$2058",
+    "duration": "6 Nights / 7 Days",
+    "rating": 4.8,
+    "images": [
+      "https://picsum.photos/seed/etosha_national_park_namibia_28_1/800/600",
+      "https://picsum.photos/seed/etosha_national_park_namibia_28_2/800/600"
+    ],
+    "description": "Witness the majestic wildlife in its natural habitat.",
+    "shortDescription": "Explore the heart of African wilderness.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Nature Walk", "activity": "Travelers can learn about natural beauty." },
+      { "day": 2, "title": "Day 2: Leisure", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 3, "title": "Day 3: Adventure", "activity": "Meet local communities and experience traditions." },
+      { "day": 4, "title": "Day 4: Leisure", "activity": "Participants explore local culture and nature." },
+      { "day": 5, "title": "Day 5: Nature Walk", "activity": "Meet local communities and experience traditions." },
+      { "day": 6, "title": "Day 6: Departure", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 7, "title": "Day 7: Cultural Tour", "activity": "Visitors enjoy wildlife safaris and hikes." }
+    ]
+  },
+  {
+    "id": 29,
+    "destination": "Kruger National Park, South Africa",
+    "category": "Wildlife",
+    "packageName": "Savannah Journey",
+    "price": "$2287",
+    "duration": "6 Nights / 7 Days",
+    "rating": 4.8,
+    "images": [
+      "https://picsum.photos/seed/kruger_national_park_south_africa_29_1/800/600",
+      "https://picsum.photos/seed/kruger_national_park_south_africa_29_2/800/600"
+    ],
+    "description": "Travel across vast savannahs and lush jungles.",
+    "shortDescription": "Enjoy up-close encounters with exotic wildlife.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Safari", "activity": "Farewell breakfast and transfer." },
+      { "day": 2, "title": "Day 2: Nature Walk", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 3, "title": "Day 3: Arrival", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 4, "title": "Day 4: Cultural Tour", "activity": "Travelers can learn about natural beauty." },
+      { "day": 5, "title": "Day 5: Departure", "activity": "Travelers can learn about natural beauty." },
+      { "day": 6, "title": "Day 6: Cultural Tour", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 7, "title": "Day 7: Safari", "activity": "Visitors enjoy wildlife safaris and hikes." }
+    ]
+  },
+  {
+    "id": 30,
+    "destination": "Maasai Mara, Kenya",
+    "category": "Wildlife",
+    "packageName": "Savannah Journey",
+    "price": "$1771",
+    "duration": "4 Nights / 5 Days",
+    "rating": 4.8,
+    "images": [
+      "https://picsum.photos/seed/maasai_mara_kenya_30_1/800/600",
+      "https://picsum.photos/seed/maasai_mara_kenya_30_2/800/600"
+    ],
+    "description": "Witness the majestic wildlife in its natural habitat.",
+    "shortDescription": "Discover ancient cultures and wild landscapes.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Cultural Tour", "activity": "Travelers can learn about natural beauty." },
+      { "day": 2, "title": "Day 2: Leisure", "activity": "Participants explore local culture and nature." },
+      { "day": 3, "title": "Day 3: Adventure", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 4, "title": "Day 4: Cultural Tour", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 5, "title": "Day 5: Adventure", "activity": "Farewell breakfast and transfer." }
+    ]
+  },
+  {
+    "id": 31,
+    "destination": "Maasai Mara, Kenya",
+    "category": "Wildlife",
+    "packageName": "Savannah Journey",
+    "price": "$2465",
+    "duration": "3 Nights / 4 Days",
+    "rating": 4.6,
+    "images": [
+      "https://picsum.photos/seed/maasai_mara_kenya_31_1/800/600",
+      "https://picsum.photos/seed/maasai_mara_kenya_31_2/800/600"
+    ],
+    "description": "Enjoy close encounters with Africa's Big Five.",
+    "shortDescription": "You will experience historic landmarks.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Safari", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 2, "title": "Day 2: Nature Walk", "activity": "Meet local communities and experience traditions." },
+      { "day": 3, "title": "Day 3: Leisure", "activity": "Participants explore local culture and nature." },
+      { "day": 4, "title": "Day 4: Arrival", "activity": "Participants explore local culture and nature." }
+    ]
+  },
+  {
+    "id": 32,
+    "destination": "Kruger National Park, South Africa",
+    "category": "Wildlife",
+    "packageName": "Wildlife Tour",
+    "price": "$1848",
+    "duration": "6 Nights / 7 Days",
+    "rating": 4.8,
+    "images": [
+      "https://picsum.photos/seed/kruger_national_park_south_africa_32_1/800/600",
+      "https://picsum.photos/seed/kruger_national_park_south_africa_32_2/800/600"
+    ],
+    "description": "Travel across vast savannahs and lush jungles.",
+    "shortDescription": "You will experience historic landmarks.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Cultural Tour", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 2, "title": "Day 2: Adventure", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 3, "title": "Day 3: Cultural Tour", "activity": "Farewell breakfast and transfer." },
+      { "day": 4, "title": "Day 4: Safari", "activity": "Travelers can learn about natural beauty." },
+      { "day": 5, "title": "Day 5: Safari", "activity": "Farewell breakfast and transfer." },
+      { "day": 6, "title": "Day 6: Departure", "activity": "Farewell breakfast and transfer." },
+      { "day": 7, "title": "Day 7: Departure", "activity": "Travelers can learn about natural beauty." }
+    ]
+  },
+  {
+    "id": 33,
+    "destination": "Madikwe Game Reserve, South Africa",
+    "category": "Wildlife",
+    "packageName": "Savannah Journey",
+    "price": "$2457",
+    "duration": "5 Nights / 6 Days",
+    "rating": 5.0,
+    "images": [
+      "https://picsum.photos/seed/madikwe_game_reserve_south_africa_33_1/800/600",
+      "https://picsum.photos/seed/madikwe_game_reserve_south_africa_33_2/800/600"
+    ],
+    "description": "Experience nature and exotic animals up close.",
+    "shortDescription": "Explore the heart of African wilderness.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Departure", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 2, "title": "Day 2: Leisure", "activity": "Meet local communities and experience traditions." },
+      { "day": 3, "title": "Day 3: Arrival", "activity": "Travelers can learn about natural beauty." },
+      { "day": 4, "title": "Day 4: Leisure", "activity": "Travelers can learn about natural beauty." },
+      { "day": 5, "title": "Day 5: Adventure", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 6, "title": "Day 6: Leisure", "activity": "Meet local communities and experience traditions." }
+    ]
+  },
+  {
+    "id": 34,
+    "destination": "Bwindi Forest, Uganda",
+    "category": "Wildlife",
+    "packageName": "Savannah Journey",
+    "price": "$1577",
+    "duration": "5 Nights / 6 Days",
+    "rating": 4.9,
+    "images": [
+      "https://picsum.photos/seed/bwindi_forest_uganda_34_1/800/600",
+      "https://picsum.photos/seed/bwindi_forest_uganda_34_2/800/600"
+    ],
+    "description": "Witness the majestic wildlife in its natural habitat.",
+    "shortDescription": "Discover ancient cultures and wild landscapes.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Nature Walk", "activity": "Farewell breakfast and transfer." },
+      { "day": 2, "title": "Day 2: Nature Walk", "activity": "Travelers can learn about natural beauty." },
+      { "day": 3, "title": "Day 3: Cultural Tour", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 4, "title": "Day 4: Nature Walk", "activity": "Farewell breakfast and transfer." },
+      { "day": 5, "title": "Day 5: Leisure", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 6, "title": "Day 6: Cultural Tour", "activity": "Relax at scenic spots and observe native fauna." }
+    ]
+  },
+  {
+    "id": 35,
+    "destination": "Kruger National Park, South Africa",
+    "category": "Wildlife",
+    "packageName": "Wildlife Tour",
+    "price": "$2788",
+    "duration": "6 Nights / 7 Days",
+    "rating": 4.5,
+    "images": [
+      "https://picsum.photos/seed/kruger_national_park_south_africa_35_1/800/600",
+      "https://picsum.photos/seed/kruger_national_park_south_africa_35_2/800/600"
+    ],
+    "description": "Witness the majestic wildlife in its natural habitat.",
+    "shortDescription": "You will experience historic landmarks.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Adventure", "activity": "Participants explore local culture and nature." },
+      { "day": 2, "title": "Day 2: Leisure", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 3, "title": "Day 3: Leisure", "activity": "Participants explore local culture and nature." },
+      { "day": 4, "title": "Day 4: Cultural Tour", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 5, "title": "Day 5: Departure", "activity": "Participants explore local culture and nature." },
+      { "day": 6, "title": "Day 6: Leisure", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 7, "title": "Day 7: Safari", "activity": "Enjoy riverside picnics and birdwatching." }
+    ]
+  },
+  {
+    "id": 36,
+    "destination": "Cape Town, South Africa",
+    "category": "Wildlife",
+    "packageName": "Savannah Journey",
+    "price": "$2974",
+    "duration": "4 Nights / 5 Days",
+    "rating": 4.7,
+    "images": [
+      "https://picsum.photos/seed/cape_town_south_africa_36_1/800/600",
+      "https://picsum.photos/seed/cape_town_south_africa_36_2/800/600"
+    ],
+    "description": "Go on thrilling safaris and explore breathtaking landscapes.",
+    "shortDescription": "Enjoy up-close encounters with exotic wildlife.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Safari", "activity": "Meet local communities and experience traditions." },
+      { "day": 2, "title": "Day 2: Leisure", "activity": "Farewell breakfast and transfer." },
+      { "day": 3, "title": "Day 3: Cultural Tour", "activity": "Travelers can learn about natural beauty." },
+      { "day": 4, "title": "Day 4: Safari", "activity": "Participants explore local culture and nature." },
+      { "day": 5, "title": "Day 5: Nature Walk", "activity": "Participants explore local culture and nature." }
+    ]
+  },
+  {
+    "id": 37,
+    "destination": "Serengeti, Tanzania",
+    "category": "Wildlife",
+    "packageName": "Savannah Journey",
+    "price": "$2060",
+    "duration": "5 Nights / 6 Days",
+    "rating": 4.8,
+    "images": [
+      "https://picsum.photos/seed/serengeti_tanzania_37_1/800/600",
+      "https://picsum.photos/seed/serengeti_tanzania_37_2/800/600"
+    ],
+    "description": "Enjoy close encounters with Africa's Big Five.",
+    "shortDescription": "Enjoy up-close encounters with exotic wildlife.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Safari", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 2, "title": "Day 2: Leisure", "activity": "Farewell breakfast and transfer." },
+      { "day": 3, "title": "Day 3: Cultural Tour", "activity": "Travelers can learn about natural beauty." },
+      { "day": 4, "title": "Day 4: Safari", "activity": "Travelers can learn about natural beauty." },
+      { "day": 5, "title": "Day 5: Adventure", "activity": "Meet local communities and experience traditions." },
+      { "day": 6, "title": "Day 6: Leisure", "activity": "Travelers can learn about natural beauty." }
+    ]
+  },
+  {
+    "id": 38,
+    "destination": "Madikwe Game Reserve, South Africa",
+    "category": "Wildlife",
+    "packageName": "Wildlife Tour",
+    "price": "$2212",
+    "duration": "5 Nights / 6 Days",
+    "rating": 4.6,
+    "images": [
+      "https://picsum.photos/seed/madikwe_game_reserve_south_africa_38_1/800/600",
+      "https://picsum.photos/seed/madikwe_game_reserve_south_africa_38_2/800/600"
+    ],
+    "description": "Witness the majestic wildlife in its natural habitat.",
+    "shortDescription": "Enjoy up-close encounters with exotic wildlife.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Nature Walk", "activity": "Travelers can learn about natural beauty." },
+      { "day": 2, "title": "Day 2: Adventure", "activity": "Meet local communities and experience traditions." },
+      { "day": 3, "title": "Day 3: Nature Walk", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 4, "title": "Day 4: Leisure", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 5, "title": "Day 5: Safari", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 6, "title": "Day 6: Departure", "activity": "Meet local communities and experience traditions." }
+    ]
+  },
+  {
+    "id": 39,
+    "destination": "Madikwe Game Reserve, South Africa",
+    "category": "Wildlife",
+    "packageName": "Nature Expedition",
+    "price": "$2049",
+    "duration": "5 Nights / 6 Days",
+    "rating": 4.8,
+    "images": [
+      "https://picsum.photos/seed/madikwe_game_reserve_south_africa_39_1/800/600",
+      "https://picsum.photos/seed/madikwe_game_reserve_south_africa_39_2/800/600"
+    ],
+    "description": "Witness the majestic wildlife in its natural habitat.",
+    "shortDescription": "Discover ancient cultures and wild landscapes.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Safari", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 2, "title": "Day 2: Nature Walk", "activity": "Meet local communities and experience traditions." },
+      { "day": 3, "title": "Day 3: Departure", "activity": "Farewell breakfast and transfer." },
+      { "day": 4, "title": "Day 4: Adventure", "activity": "Travelers can learn about natural beauty." },
+      { "day": 5, "title": "Day 5: Arrival", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 6, "title": "Day 6: Cultural Tour", "activity": "Meet local communities and experience traditions." }
+    ]
+  },
+  {
+    "id": 40,
+    "destination": "Okavango Delta, Botswana",
+    "category": "Wildlife",
+    "packageName": "Safari Adventure",
+    "price": "$1607",
+    "duration": "5 Nights / 6 Days",
+    "rating": 4.9,
+    "images": [
+      "https://picsum.photos/seed/okavango_delta_botswana_40_1/800/600",
+      "https://picsum.photos/seed/okavango_delta_botswana_40_2/800/600"
+    ],
+    "description": "Enjoy close encounters with Africa's Big Five.",
+    "shortDescription": "Explore the heart of African wilderness.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Adventure", "activity": "Meet local communities and experience traditions." },
+      { "day": 2, "title": "Day 2: Leisure", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 3, "title": "Day 3: Safari", "activity": "Travelers can learn about natural beauty." },
+      { "day": 4, "title": "Day 4: Leisure", "activity": "Participants explore local culture and nature." },
+      { "day": 5, "title": "Day 5: Cultural Tour", "activity": "Farewell breakfast and transfer." },
+      { "day": 6, "title": "Day 6: Cultural Tour", "activity": "Visitors enjoy wildlife safaris and hikes." }
+    ]
+  },
+  {
+    "id": 41,
+    "destination": "Etosha National Park, Namibia",
+    "category": "Wildlife",
+    "packageName": "Nature Expedition",
+    "price": "$2792",
+    "duration": "6 Nights / 7 Days",
+    "rating": 4.7,
+    "images": [
+      "https://picsum.photos/seed/etosha_national_park_namibia_41_1/800/600",
+      "https://picsum.photos/seed/etosha_national_park_namibia_41_2/800/600"
+    ],
+    "description": "Go on thrilling safaris and explore breathtaking landscapes.",
+    "shortDescription": "Explore the heart of African wilderness.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Leisure", "activity": "Participants explore local culture and nature." },
+      { "day": 2, "title": "Day 2: Arrival", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 3, "title": "Day 3: Cultural Tour", "activity": "Travelers can learn about natural beauty." },
+      { "day": 4, "title": "Day 4: Safari", "activity": "Farewell breakfast and transfer." },
+      { "day": 5, "title": "Day 5: Adventure", "activity": "Meet local communities and experience traditions." },
+      { "day": 6, "title": "Day 6: Leisure", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 7, "title": "Day 7: Cultural Tour", "activity": "Travelers can learn about natural beauty." }
+    ]
+  },
+  {
+    "id": 42,
+    "destination": "Cape Town, South Africa",
+    "category": "Wildlife",
+    "packageName": "Nature Expedition",
+    "price": "$2230",
+    "duration": "3 Nights / 4 Days",
+    "rating": 5.0,
+    "images": [
+      "https://picsum.photos/seed/cape_town_south_africa_42_1/800/600",
+      "https://picsum.photos/seed/cape_town_south_africa_42_2/800/600"
+    ],
+    "description": "Go on thrilling safaris and explore breathtaking landscapes.",
+    "shortDescription": "You will experience historic landmarks.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Leisure", "activity": "Participants explore local culture and nature." },
+      { "day": 2, "title": "Day 2: Safari", "activity": "Travelers can learn about natural beauty." },
+      { "day": 3, "title": "Day 3: Departure", "activity": "Farewell breakfast and transfer." },
+      { "day": 4, "title": "Day 4: Departure", "activity": "Enjoy riverside picnics and birdwatching." }
+    ]
+  },
+  {
+    "id": 43,
+    "destination": "Chobe National Park, Botswana",
+    "category": "Wildlife",
+    "packageName": "Big Five Safari",
+    "price": "$2422",
+    "duration": "4 Nights / 5 Days",
+    "rating": 4.8,
+    "images": [
+      "https://picsum.photos/seed/chobe_national_park_botswana_43_1/800/600",
+      "https://picsum.photos/seed/chobe_national_park_botswana_43_2/800/600"
+    ],
+    "description": "Go on thrilling safaris and explore breathtaking landscapes.",
+    "shortDescription": "Explore the heart of African wilderness.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Arrival", "activity": "Meet local communities and experience traditions." },
+      { "day": 2, "title": "Day 2: Adventure", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 3, "title": "Day 3: Cultural Tour", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 4, "title": "Day 4: Departure", "activity": "Visitors enjoy wildlife safaris and hikes." }
+    ]
+  },
+  {
+    "id": 44,
+    "destination": "Bwindi Forest, Uganda",
+    "category": "Wildlife",
+    "packageName": "Nature Expedition",
+    "price": "$2145",
+    "duration": "5 Nights / 6 Days",
+    "rating": 5.0,
+    "images": [
+      "https://picsum.photos/seed/bwindi_forest_uganda_44_1/800/600",
+      "https://picsum.photos/seed/bwindi_forest_uganda_44_2/800/600"
+    ],
+    "description": "Travel across vast savannahs and lush jungles.",
+    "shortDescription": "Visit scenic and wildlife-rich destinations.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Nature Walk", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 2, "title": "Day 2: Leisure", "activity": "Participants explore local culture and nature." },
+      { "day": 3, "title": "Day 3: Nature Walk", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 4, "title": "Day 4: Leisure", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 5, "title": "Day 5: Safari", "activity": "Meet local communities and experience traditions." },
+      { "day": 6, "title": "Day 6: Arrival", "activity": "Farewell breakfast and transfer." }
+    ]
+  },
+  {
+    "id": 45,
+    "destination": "Chobe National Park, Botswana",
+    "category": "Wildlife",
+    "packageName": "Savannah Journey",
+    "price": "$2482",
+    "duration": "4 Nights / 5 Days",
+    "rating": 4.9,
+    "images": [
+      "https://picsum.photos/seed/chobe_national_park_botswana_45_1/800/600",
+      "https://picsum.photos/seed/chobe_national_park_botswana_45_2/800/600"
+    ],
+    "description": "Experience nature and exotic animals up close.",
+    "shortDescription": "Explore the heart of African wilderness.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Leisure", "activity": "Meet local communities and experience traditions." },
+      { "day": 2, "title": "Day 2: Nature Walk", "activity": "Travelers can learn about natural beauty." },
+      { "day": 3, "title": "Day 3: Departure", "activity": "Travelers can learn about natural beauty." },
+      { "day": 4, "title": "Day 4: Departure", "activity": "Travelers can learn about natural beauty." },
+      { "day": 5, "title": "Day 5: Adventure", "activity": "Participants explore local culture and nature." }
+    ]
+  },
+  {
+    "id": 46,
+    "destination": "Serengeti, Tanzania",
+    "category": "Wildlife",
+    "packageName": "Safari Adventure",
+    "price": "$2643",
+    "duration": "6 Nights / 7 Days",
+    "rating": 4.6,
+    "images": [
+      "https://picsum.photos/seed/serengeti_tanzania_46_1/800/600",
+      "https://picsum.photos/seed/serengeti_tanzania_46_2/800/600"
+    ],
+    "description": "Witness the majestic wildlife in its natural habitat.",
+    "shortDescription": "Enjoy up-close encounters with exotic wildlife.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Leisure", "activity": "Farewell breakfast and transfer." },
+      { "day": 2, "title": "Day 2: Arrival", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 3, "title": "Day 3: Arrival", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 4, "title": "Day 4: Safari", "activity": "Participants explore local culture and nature." },
+      { "day": 5, "title": "Day 5: Adventure", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 6, "title": "Day 6: Adventure", "activity": "Meet local communities and experience traditions." },
+      { "day": 7, "title": "Day 7: Arrival", "activity": "Enjoy riverside picnics and birdwatching." }
+    ]
+  },
+  {
+    "id": 47,
+    "destination": "Serengeti, Tanzania",
+    "category": "Wildlife",
+    "packageName": "Savannah Journey",
+    "price": "$2367",
+    "duration": "5 Nights / 6 Days",
+    "rating": 4.6,
+    "images": [
+      "https://picsum.photos/seed/serengeti_tanzania_47_1/800/600",
+      "https://picsum.photos/seed/serengeti_tanzania_47_2/800/600"
+    ],
+    "description": "Enjoy close encounters with Africa's Big Five.",
+    "shortDescription": "Visit scenic and wildlife-rich destinations.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Arrival", "activity": "Farewell breakfast and transfer." },
+      { "day": 2, "title": "Day 2: Nature Walk", "activity": "Travelers can learn about natural beauty." },
+      { "day": 3, "title": "Day 3: Safari", "activity": "Relax at scenic spots and observe native fauna." },
+      { "day": 4, "title": "Day 4: Cultural Tour", "activity": "Travelers can learn about natural beauty." },
+      { "day": 5, "title": "Day 5: Cultural Tour", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 6, "title": "Day 6: Adventure", "activity": "Relax at scenic spots and observe native fauna." }
+    ]
+  },
+  {
+    "id": 48,
+    "destination": "Etosha National Park, Namibia",
+    "category": "Wildlife",
+    "packageName": "Savannah Journey",
+    "price": "$2328",
+    "duration": "6 Nights / 7 Days",
+    "rating": 4.7,
+    "images": [
+      "https://picsum.photos/seed/etosha_national_park_namibia_48_1/800/600",
+      "https://picsum.photos/seed/etosha_national_park_namibia_48_2/800/600"
+    ],
+    "description": "Witness the majestic wildlife in its natural habitat.",
+    "shortDescription": "Discover ancient cultures and wild landscapes.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Cultural Tour", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 2, "title": "Day 2: Safari", "activity": "Meet local communities and experience traditions." },
+      { "day": 3, "title": "Day 3: Cultural Tour", "activity": "Travelers can learn about natural beauty." },
+      { "day": 4, "title": "Day 4: Leisure", "activity": "Participants explore local culture and nature." },
+      { "day": 5, "title": "Day 5: Departure", "activity": "Farewell breakfast and transfer." },
+      { "day": 6, "title": "Day 6: Departure", "activity": "Participants explore local culture and nature." },
+      { "day": 7, "title": "Day 7: Departure", "activity": "Enjoy riverside picnics and birdwatching." }
+    ]
+  },
+  {
+    "id": 49,
+    "destination": "Serengeti, Tanzania",
+    "category": "Wildlife",
+    "packageName": "Safari Adventure",
+    "price": "$2614",
+    "duration": "4 Nights / 5 Days",
+    "rating": 4.8,
+    "images": [
+      "https://picsum.photos/seed/serengeti_tanzania_49_1/800/600",
+      "https://picsum.photos/seed/serengeti_tanzania_49_2/800/600"
+    ],
+    "description": "Enjoy close encounters with Africa's Big Five.",
+    "shortDescription": "Enjoy up-close encounters with exotic wildlife.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Departure", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 2, "title": "Day 2: Arrival", "activity": "Participants explore local culture and nature." },
+      { "day": 3, "title": "Day 3: Leisure", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 4, "title": "Day 4: Cultural Tour", "activity": "Participants explore local culture and nature." },
+      { "day": 5, "title": "Day 5: Arrival", "activity": "Meet local communities and experience traditions." }
+    ]
+  },
+  {
+    "id": 50,
+    "destination": "Kruger National Park, South Africa",
+    "category": "Wildlife",
+    "packageName": "Big Five Safari",
+    "price": "$2756",
+    "duration": "5 Nights / 6 Days",
+    "rating": 4.7,
+    "images": [
+      "https://picsum.photos/seed/kruger_national_park_south_africa_50_1/800/600",
+      "https://picsum.photos/seed/kruger_national_park_south_africa_50_2/800/600"
+    ],
+    "description": "Enjoy close encounters with Africa's Big Five.",
+    "shortDescription": "You will experience historic landmarks.",
+    "longDescription": "Participants explore and enjoy historic landmarks. Guests experience culinary delights. You will see breathtaking views and natural beauty. Visitors will witness local wildlife in its natural habitat.",
+    "itinerary": [
+      { "day": 1, "title": "Day 1: Leisure", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 2, "title": "Day 2: Departure", "activity": "Visitors enjoy wildlife safaris and hikes." },
+      { "day": 3, "title": "Day 3: Adventure", "activity": "Travelers can learn about natural beauty." },
+      { "day": 4, "title": "Day 4: Adventure", "activity": "Farewell breakfast and transfer." },
+      { "day": 5, "title": "Day 5: Safari", "activity": "Enjoy riverside picnics and birdwatching." },
+      { "day": 6, "title": "Day 6: Safari", "activity": "Enjoy riverside picnics and birdwatching." }
+    ]
+  }
+]
