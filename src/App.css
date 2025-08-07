@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@font-face {
+    font-family: 'Great Vibes';
+    src: url('../src/assets/fonts/GreatVibes-Regular.eot');
+    src: url('../src/assets/fonts/GreatVibes-Regular.eot?#iefix') format('embedded-opentype'),
+        url('../src/assets/fonts/GreatVibes-Regular.woff2') format('woff2'),
+        url('../src/assets/fonts/GreatVibes-Regular.woff') format('woff'),
+        url('../src/assets/fonts/GreatVibes-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body {
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 16px;
+    color: #1D231F;
+}
+
+@theme{
+    /* spacing */
+    --spacing-container: 1440px;
+
+    /* Font family */
+    --font-lora: "Lora", serif;
+    --font-great-vibes: 'Great Vibes';
+
+
+    /* Color */
+    --color-primary: #FF681A;
+    --color-secondary: #7A17BF;
+    --color-dark: #1D231F;
+
+}
+
+.swiper-pagination {
+    @apply flex lg:flex-col !gap-4 !mt-4 lg:!mt-0 !relative lg:!absolute left-0 !bottom-0 lg:!top-0 justify-center lg:!w-auto before:content-[''] before:absolute before:h-[5px] before:lg:h-[100px] before:w-[120px] before:lg:w-[5px] before:bg-primary before:left-0 before:top-0 before:lg:top-auto before:bottom-0 before:lg:bottom-auto before:right-0 before:m-auto before:-rotate-z-1;
+}
+.swiper-pagination-bullet {
+    @apply !bg-white !text-dark font-bold font-lora text-lg !opacity-100 transition-colors duration-300 ease-in-out relative z-10;
+}
+.swiper-pagination-bullet.swiper-pagination-bullet-active{
+    @apply !bg-primary !text-white;
+}
+.swiper-button-prev, .swiper-button-next{
+    @apply !text-primary hover:!text-secondary;
+}
